@@ -68,10 +68,10 @@ All code was reviewed, customized, and tested by me to meet requirements.
 ## 📸 Screenshots
 
 ### Search Results
-![Search results view](./assets/1.png)
+![Search results view](./src/assets/1.png)
 
 ### Product Detail
-![Product detail view with flags](./assets/2.png)
+![Product detail view with flags](./src/assets/2.png)
 
 ## 🚀 Future Improvements
 
